@@ -1,0 +1,855 @@
+<!DOCTYPE html>
+<html class="dark scroll-smooth" lang="en" style="">
+
+<head>
+    <meta charset="utf-8">
+    <meta content="width=device-width, initial-scale=1.0" name="viewport">
+    <meta name="description"
+        content="Portofolio Ilham Nugroho - Mahasiswa Teknik Listrik dan Instalasi, Politeknik Industri Logam Morowali.">
+    <meta property="og:title" content="TEKNIK SISTEM TEGANGAN TINGGI - Ilham Nugroho">
+    <meta property="og:description" content="Portofolio teknis dan profil kompetensi kelistrikan dari Ilham Nugroho.">
+    <meta property="og:image" content="saya.jpg">
+    <meta property="og:type" content="website">
+    <title>TEKNIK SISTEM TEGANGAN TINGGI - Ilham Nugroho</title>
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap"
+        rel="stylesheet">
+    <link
+        href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;700&amp;family=Space+Mono:wght@400;700&amp;display=swap"
+        rel="stylesheet">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap"
+        rel="stylesheet">
+    <script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "on-secondary-fixed-variant": "#004f54",
+                        "primary-container": "#050505",
+                        "secondary": "#d3fbff",
+                        "on-tertiary": "#283500",
+                        "surface-container-high": "#2a2a2a",
+                        "background": "#131313",
+                        "on-tertiary-container": "#668100",
+                        "outline": "#8e9192",
+                        "surface-variant": "#353535",
+                        "on-tertiary-fixed-variant": "#3c4d00",
+                        "surface-dim": "#131313",
+                        "inverse-primary": "#5f5e5e",
+                        "secondary-container": "#00eefc",
+                        "secondary-fixed": "#7df4ff",
+                        "surface-tint": "#c9c6c5",
+                        "primary": "#c9c6c5",
+                        "on-secondary-container": "#00686f",
+                        "on-error-container": "#ffdad6",
+                        "surface-bright": "#393939",
+                        "tertiary": "#abd600",
+                        "surface-container": "#20201f",
+                        "on-primary-fixed-variant": "#474646",
+                        "on-primary-fixed": "#1c1b1b",
+                        "on-background": "#e5e2e1",
+                        "surface": "#131313",
+                        "surface-container-lowest": "#0e0e0e",
+                        "primary-fixed": "#e5e2e1",
+                        "error-container": "#93000a",
+                        "error": "#ffb4ab",
+                        "secondary-fixed-dim": "#00dbe9",
+                        "on-error": "#690005",
+                        "on-primary-container": "#797777",
+                        "on-surface": "#e5e2e1",
+                        "surface-container-low": "#1c1b1b",
+                        "on-surface-variant": "#c4c7c7",
+                        "primary-fixed-dim": "#c9c6c5",
+                        "on-primary": "#313030",
+                        "tertiary-container": "#040600",
+                        "on-tertiary-fixed": "#161e00",
+                        "on-secondary": "#00363a",
+                        "inverse-on-surface": "#313030",
+                        "outline-variant": "#444748",
+                        "on-secondary-fixed": "#002022",
+                        "tertiary-fixed-dim": "#abd600",
+                        "surface-container-highest": "#353535",
+                        "inverse-surface": "#e5e2e1",
+                        "tertiary-fixed": "#c3f400"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0px",
+                        "lg": "0px",
+                        "xl": "0px",
+                        "full": "0px"
+                    },
+                    "spacing": {
+                        "xs": "8px",
+                        "md": "24px",
+                        "margin": "32px",
+                        "gutter": "24px",
+                        "sm": "16px",
+                        "lg": "48px",
+                        "xl": "80px",
+                        "base": "4px"
+                    },
+                    "fontFamily": {
+                        "headline-lg": ["Space Mono"],
+                        "code-sm": ["JetBrains Mono"],
+                        "body-lg": ["JetBrains Mono"],
+                        "body-md": ["JetBrains Mono"],
+                        "display-lg": ["Space Mono"],
+                        "label-caps": ["Space Mono"],
+                        "headline-md": ["Space Mono"]
+                    },
+                    "fontSize": {
+                        "headline-lg": ["32px", { "lineHeight": "1.2", "letterSpacing": "0.05em", "fontWeight": "700" }],
+                        "code-sm": ["12px", { "lineHeight": "1.4", "letterSpacing": "0.02em", "fontWeight": "500" }],
+                        "body-lg": ["18px", { "lineHeight": "1.6", "fontWeight": "400" }],
+                        "body-md": ["14px", { "lineHeight": "1.5", "fontWeight": "400" }],
+                        "display-lg": ["48px", { "lineHeight": "1.1", "letterSpacing": "-0.02em", "fontWeight": "700" }],
+                        "label-caps": ["11px", { "lineHeight": "1", "letterSpacing": "0.1em", "fontWeight": "700" }],
+                        "headline-md": ["24px", { "lineHeight": "1.2", "fontWeight": "700" }]
+                    },
+                    "backgroundImage": {
+                        'circuit-grid': 'linear-gradient(rgba(0, 238, 252, 0.05) 1px, transparent 1px), linear-gradient(90deg, rgba(0, 238, 252, 0.05) 1px, transparent 1px)'
+                    }
+                },
+            },
+        }
+    </script>
+    <style>
+        body {
+            background-size: 24px 24px;
+        }
+
+        .neon-border {
+            box-shadow: 0 0 0 1px #00eefc inset;
+        }
+
+        .neon-border-hover:hover {
+            box-shadow: 0 0 0 1px #00eefc inset, 0 0 10px #00eefc inset, 0 0 10px #00eefc;
+        }
+
+        .chamfered-card {
+            clip-path: polygon(0 0, calc(100% - 20px) 0, 100% 20px, 100% 100%, 0 100%);
+        }
+
+        .map-filter iframe {
+            filter: grayscale(1) contrast(1.2) sepia(1) hue-rotate(130deg);
+        }
+
+        .btn-pulse {
+            animation: pulse-neon 2s infinite;
+        }
+
+        /* Lightbox HUD style */
+        .hud-corner {
+            width: 20px;
+            height: 20px;
+            border: 2px solid #00eefc;
+            position: absolute;
+        }
+
+        .hud-tl {
+            top: 0;
+            left: 0;
+            border-right: none;
+            border-bottom: none;
+        }
+
+        .hud-tr {
+            top: 0;
+            right: 0;
+            border-left: none;
+            border-bottom: none;
+        }
+
+        .hud-bl {
+            bottom: 0;
+            left: 0;
+            border-right: none;
+            border-top: none;
+        }
+
+        .hud-br {
+            bottom: 0;
+            right: 0;
+            border-left: none;
+            border-top: none;
+        }
+
+        #terminal-input {
+            caret-color: #00eefc;
+        }
+
+        #terminal-input:focus {
+            outline: none;
+            box-shadow: none;
+        }
+
+        /* Scroll Animations (Industrial Theme) */
+        .boot-up {
+            opacity: 0;
+            transform: scale(0.98) translateY(20px);
+            filter: contrast(200%) brightness(150%) hue-rotate(90deg) grayscale(80%);
+            transition: all 0.8s cubic-bezier(0.16, 1, 0.3, 1);
+        }
+
+        .boot-up.active {
+            opacity: 1;
+            transform: scale(1) translateY(0);
+            filter: contrast(100%) brightness(100%) hue-rotate(0deg) grayscale(0%);
+        }
+    </style>
+</head>
+
+<body class="bg-primary-container text-on-surface bg-circuit-grid min-h-screen pt-20 pb-sm">
+    <!-- TopNavBar -->
+    <nav
+        class="fixed top-0 left-0 w-full z-50 flex justify-between items-center px-4 md:px-margin h-20 bg-primary-container/80 backdrop-blur-xl font-code-sm text-code-sm uppercase tracking-widest border-b border-secondary/30">
+
+        <!-- Mobile Toggle -->
+        <button id="btn-mobile-menu"
+            class="md:hidden text-secondary hover:text-primary-container hover:bg-secondary border border-secondary p-1 flex items-center justify-center transition-colors">
+            <span class="material-symbols-outlined">menu</span>
+        </button>
+
+        <!-- Nav Links (Desktop & Mobile Drawer) -->
+        <div id="nav-menu"
+            class="absolute md:static top-20 left-0 w-full md:w-auto bg-primary-container/95 md:bg-transparent backdrop-blur-xl md:backdrop-blur-none border-b border-secondary/30 md:border-none flex-col md:flex-row gap-lg md:items-center flex-grow hidden md:flex p-md md:p-0 shadow-[0_10px_30px_rgba(0,0,0,0.8)] md:shadow-none transition-all">
+            <a class="nav-link text-tertiary font-bold md:border-b-2 border-l-4 md:border-l-0 border-tertiary pl-4 md:pl-0 md:pb-1 translate-y-0.5 duration-75 block md:inline-block"
+                href="#beranda">01.BERANDA</a>
+            <a class="nav-link text-on-surface-variant hover:text-secondary transition-colors hover:bg-secondary/10 hover:shadow-[0_0_10px_#00eefc] px-4 md:px-2 py-2 md:py-1 block md:inline-block border-l-4 md:border-l-0 border-transparent"
+                href="#skills-section">02.KEAHLIAN</a>
+            <a class="nav-link text-on-surface-variant hover:text-secondary transition-colors hover:bg-secondary/10 hover:shadow-[0_0_10px_#00eefc] px-4 md:px-2 py-2 md:py-1 block md:inline-block border-l-4 md:border-l-0 border-transparent"
+                href="#galeri">03.GALERI</a>
+            <a class="nav-link text-on-surface-variant hover:text-secondary transition-colors hover:bg-secondary/10 hover:shadow-[0_0_10px_#00eefc] px-4 md:px-2 py-2 md:py-1 block md:inline-block border-l-4 md:border-l-0 border-transparent"
+                href="#organisasi">04.ORGANISASI</a>
+        </div>
+
+        <button id="btn-contact-nav"
+            class="bg-primary-container text-secondary border border-secondary px-2 md:px-sm py-1 md:py-xs font-code-sm hover:bg-secondary hover:text-primary-container hover:shadow-[0_0_10px_#00eefc] transition-all uppercase text-[10px] md:text-xs">
+            SAMBUNGKAN_KABEL
+        </button>
+    </nav>
+    <main class="max-w-[1440px] mx-auto px-4 md:px-margin py-lg space-y-xl">
+        <!-- Hero Section -->
+        <section id="beranda"
+            class="grid grid-cols-1 md:grid-cols-12 gap-gutter items-center border border-outline-variant/30 p-md pt-14 md:pt-md relative boot-up">
+            <div
+                class="absolute top-0 right-0 border-b border-l border-outline-variant/30 px-2 py-1 font-code-sm text-[10px] md:text-[12px] text-tertiary bg-surface-container-high/50 max-w-[80%] text-right">
+                STATUS: PROFIL_PRIBADI // VER: 2025</div>
+            <div class="md:col-span-7 space-y-md order-1">
+                <p class="font-code-sm text-secondary tracking-widest uppercase">E-PDS-2045 REV: C</p>
+                <h1 class="font-display-lg text-[32px] md:text-display-lg text-on-background uppercase animate-fade-in">
+                    ILHAM NUGROHO</h1>
+                <p class="font-body-md text-body-md text-on-surface-variant max-w-md animate-fade-in"
+                    style="transition-delay:0.2s;">Mahasiswa Politeknik Industri
+                    Logam Morowali, Prodi Teknik Listrik dan Instalasi. Angkatan 2025. Lahir di Bantul, 13 Mei 2005.</p>
+                <div class="flex gap-md pt-sm"><button id="btn-init-sys"
+                        class="bg-primary-container text-secondary border border-secondary px-md py-sm font-code-sm hover:bg-secondary hover:text-primary-container hover:shadow-[0_0_10px_#00eefc] transition-all uppercase flex items-center gap-xs btn-pulse"><span
+                            class="material-symbols-outlined text-[16px]">power</span> INISIALISASI_SISTEM </button>
+                </div>
+            </div>
+            <div class="md:col-span-5 relative order-2">
+                <div
+                    class="chamfered-card border border-secondary/30 p-1 bg-surface-container-lowest/50 relative group">
+                    <div
+                        class="absolute top-2 left-2 font-code-sm text-secondary/70 bg-primary-container/80 px-1 border border-secondary/30 backdrop-blur z-10">
+                        FIG_01: SCHEMATIC_OVERVIEW</div>
+                    <div
+                        class="absolute bottom-2 right-2 font-code-sm text-tertiary bg-primary-container/80 px-1 border border-tertiary/30 backdrop-blur z-10">
+                        LOAD: 13.8kV</div><img alt="Ilham Nugroho Portrait"
+                        class="w-full aspect-[3/4] object-cover border border-outline-variant/20 opacity-90 group-hover:opacity-100 transition-opacity"
+                        src="saya.jpg">
+                </div>
+            </div>
+        </section>
+        <!-- Expertise Section -->
+        <section id="skills-section" class="space-y-md boot-up">
+            <div class="flex justify-between items-end border-b border-outline-variant/50 pb-sm">
+                <h2 class="font-headline-lg text-headline-lg text-on-background uppercase">KOMPETENSI UTAMA</h2>
+                <span class="font-code-sm text-on-surface-variant">SEC: 02</span>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-gutter">
+                <!-- Card 1: PLC -->
+                <div
+                    class="border border-outline-variant bg-surface-container-lowest p-md relative group hover:border-secondary transition-colors chamfered-card">
+                    <div class="absolute top-2 right-2 font-code-sm text-on-surface-variant">IDX: 001</div>
+                    <div class="mb-sm">
+                        <span class="material-symbols-outlined text-secondary text-[32px]">memory</span>
+                    </div>
+                    <h3 class="font-headline-md text-headline-md text-on-background uppercase mb-md">PEMROGRAMAN PLC
+                    </h3>
+                    <div class="space-y-1">
+                        <div class="flex justify-between font-code-sm text-[10px] text-on-surface-variant">
+                            <span class="">CAPACITY</span>
+                            <span class="text-tertiary">60%</span>
+                        </div>
+                        <div class="flex h-2 bg-primary-container border border-outline-variant/30">
+                            <div class="w-0 bg-tertiary h-full transition-all duration-1000 ease-out skill-bar"
+                                data-target="60%"></div>
+                        </div>
+                    </div>
+                </div>
+                <!-- Card 2: Structured Text -->
+                <div
+                    class="border border-outline-variant bg-surface-container-lowest p-md relative group hover:border-secondary transition-colors chamfered-card">
+                    <div class="absolute top-2 right-2 font-code-sm text-on-surface-variant">IDX: 002</div>
+                    <div class="mb-sm">
+                        <span class="material-symbols-outlined text-secondary text-[32px]">terminal</span>
+                    </div>
+                    <h3 class="font-headline-md text-headline-md text-on-background uppercase mb-md">PEMROGRAMAN
+                        STRUCTURED TEXT</h3>
+                    <div class="space-y-1">
+                        <div class="flex justify-between font-code-sm text-[10px] text-on-surface-variant">
+                            <span class="">CAPACITY</span>
+                            <span class="text-tertiary">70%</span>
+                        </div>
+                        <div class="flex h-2 bg-primary-container border border-outline-variant/30">
+                            <div class="w-0 bg-tertiary h-full transition-all duration-1000 ease-out skill-bar"
+                                data-target="70%"></div>
+                        </div>
+                    </div>
+                </div>
+                <!-- Card 3: IoT -->
+                <div
+                    class="border border-outline-variant bg-surface-container-lowest p-md relative group hover:border-secondary transition-colors chamfered-card">
+                    <div class="absolute top-2 right-2 font-code-sm text-on-surface-variant">IDX: 003</div>
+                    <div class="mb-sm">
+                        <span class="material-symbols-outlined text-secondary text-[32px]">router</span>
+                    </div>
+                    <h3 class="font-headline-md text-headline-md text-on-background uppercase mb-md">IOT INDUSTRI</h3>
+                    <div class="space-y-1">
+                        <div class="flex justify-between font-code-sm text-[10px] text-on-surface-variant">
+                            <span class="">CAPACITY</span>
+                            <span class="text-tertiary">40%</span>
+                        </div>
+                        <div class="flex h-2 bg-primary-container border border-outline-variant/30">
+                            <div class="w-0 bg-tertiary h-full transition-all duration-1000 ease-out skill-bar"
+                                data-target="40%"></div>
+                        </div>
+                    </div>
+                </div>
+                <!-- Card 4: 1 Fasa -->
+                <div
+                    class="border border-outline-variant bg-surface-container-lowest p-md relative group hover:border-secondary transition-colors chamfered-card">
+                    <div class="absolute top-2 right-2 font-code-sm text-on-surface-variant">IDX: 004</div>
+                    <div class="mb-sm">
+                        <span class="material-symbols-outlined text-secondary text-[32px]">bolt</span>
+                    </div>
+                    <h3 class="font-headline-md text-headline-md text-on-background uppercase mb-md">INSTALASI RUMAH 1
+                        FASA</h3>
+                    <div class="space-y-1">
+                        <div class="flex justify-between font-code-sm text-[10px] text-on-surface-variant">
+                            <span class="">CAPACITY</span>
+                            <span class="text-tertiary">80%</span>
+                        </div>
+                        <div class="flex h-2 bg-primary-container border border-outline-variant/30">
+                            <div class="w-0 bg-tertiary h-full transition-all duration-1000 ease-out skill-bar"
+                                data-target="80%"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section id="galeri" class="space-y-md boot-up">
+            <div class="flex justify-between items-end border-b border-outline-variant/50 pb-sm">
+                <h2 class="font-headline-lg text-headline-lg text-on-background uppercase">GALERI TEKNIS</h2>
+                <span class="font-code-sm text-on-surface-variant">SEC: 04</span>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-gutter">
+                <!-- Image 1: STILL_05 -->
+                <div
+                    class="aspect-video border border-outline-variant/30 bg-primary-container overflow-hidden relative group chamfered-card">
+                    <div
+                        class="absolute top-1 left-1 font-code-sm text-[8px] text-secondary bg-primary-container/80 px-1 z-10">
+                        STILL_05</div>
+                    <img alt="Technical Gallery Image 05"
+                        class="w-full h-full object-cover opacity-80 group-hover:opacity-100 transition-opacity cursor-pointer gallery-img"
+                        src="galeri-05.jpeg">
+                </div>
+                <!-- Image 2: STILL_06 -->
+                <div
+                    class="aspect-video border border-outline-variant/30 bg-primary-container overflow-hidden relative group chamfered-card">
+                    <div
+                        class="absolute top-1 left-1 font-code-sm text-[8px] text-tertiary bg-primary-container/80 px-1 z-10">
+                        STILL_06</div>
+                    <img alt="Technical Gallery Image 06"
+                        class="w-full h-full object-cover opacity-80 group-hover:opacity-100 transition-opacity cursor-pointer gallery-img"
+                        src="galeri-06.jpeg">
+                </div>
+                <!-- Image 3: STILL_07 -->
+                <div
+                    class="aspect-video border border-outline-variant/30 bg-primary-container overflow-hidden relative group chamfered-card">
+                    <div
+                        class="absolute top-1 left-1 font-code-sm text-[8px] text-secondary bg-primary-container/80 px-1 z-10">
+                        STILL_07</div>
+                    <img alt="Technical Gallery Image 07"
+                        class="w-full h-full object-cover opacity-80 group-hover:opacity-100 transition-opacity cursor-pointer gallery-img"
+                        src="galeri-07.jpeg">
+                </div>
+                <!-- Image 4: STILL_08 -->
+                <div
+                    class="aspect-video border border-outline-variant/30 bg-primary-container overflow-hidden relative group chamfered-card">
+                    <div
+                        class="absolute top-1 left-1 font-code-sm text-[8px] text-tertiary bg-primary-container/80 px-1 z-10">
+                        STILL_08</div>
+                    <img alt="Technical Gallery Image 08"
+                        class="w-full h-full object-cover opacity-80 group-hover:opacity-100 transition-opacity cursor-pointer gallery-img"
+                        src="galeri-08.jpeg">
+                </div>
+                <!-- Image 5: STILL_09 -->
+                <div
+                    class="aspect-video border border-outline-variant/30 bg-primary-container overflow-hidden relative group chamfered-card">
+                    <div
+                        class="absolute top-1 left-1 font-code-sm text-[8px] text-secondary bg-primary-container/80 px-1 z-10">
+                        STILL_09</div>
+                    <img alt="Technical Gallery Image 09"
+                        class="w-full h-full object-cover opacity-80 group-hover:opacity-100 transition-opacity cursor-pointer gallery-img"
+                        src="galeri-09.jpeg">
+                </div>
+                <!-- Image 6: STILL_10 -->
+                <div
+                    class="aspect-video border border-outline-variant/30 bg-primary-container overflow-hidden relative group chamfered-card">
+                    <div
+                        class="absolute top-1 left-1 font-code-sm text-[8px] text-tertiary bg-primary-container/80 px-1 z-10">
+                        STILL_10</div>
+                    <img alt="Technical Gallery Image 10"
+                        class="w-full h-full object-cover opacity-80 group-hover:opacity-100 transition-opacity cursor-pointer gallery-img"
+                        src="galeri-10.jpeg">
+                </div>
+            </div>
+        </section>
+        <section id="organisasi" class="space-y-md boot-up">
+            <div class="flex justify-between items-end border-b border-outline-variant/50 pb-sm">
+                <h2 class="font-headline-lg text-headline-lg text-on-background uppercase">PENGALAMAN ORGANISASI</h2>
+                <span class="font-code-sm text-on-surface-variant">SEC: 03</span>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-gutter">
+                <!-- LDK AL-JIHAD -->
+                <div class="border border-outline-variant bg-surface-container-lowest p-md space-y-md">
+                    <div class="flex items-center gap-sm border-b border-outline-variant/30 pb-sm">
+                        <div class="w-16 h-16 bg-primary-container border border-secondary/30 p-1">
+                            <img alt="Logo LDK AL-JIHAD" class="w-full h-full object-contain mix-blend-screen"
+                                src="ldk-logo.jpeg">
+                        </div>
+                        <div>
+                            <h3 class="font-headline-md text-headline-md text-secondary uppercase">LDK AL-JIHAD</h3>
+                            <p class="font-code-sm text-on-surface-variant text-[10px]">STATUS: AKTIF // DIVISI: TEKNIS
+                            </p>
+                        </div>
+                    </div>
+                    <div class="grid grid-cols-2 gap-xs">
+                        <div
+                            class="aspect-video border border-outline-variant/30 bg-primary-container overflow-hidden relative group">
+                            <div
+                                class="absolute top-1 left-1 font-code-sm text-[8px] text-secondary bg-primary-container/80 px-1 z-10">
+                                STILL_01</div>
+                            <img alt="LDK AL-JIHAD Activity"
+                                class="w-full h-full object-cover opacity-80 group-hover:opacity-100 transition-opacity cursor-pointer gallery-img"
+                                src="ldk-kegiatan-1.jpeg">
+                        </div>
+                        <div
+                            class="aspect-video border border-outline-variant/30 bg-primary-container overflow-hidden relative group">
+                            <img alt="LDK AL-JIHAD Group"
+                                class="w-full h-full object-cover opacity-80 group-hover:opacity-100 transition-opacity cursor-pointer gallery-img"
+                                src="ldk-kegiatan-2.jpeg">
+
+                        </div>
+                    </div>
+                </div>
+                <!-- HIMATEKLI -->
+                <div class="border border-outline-variant bg-surface-container-lowest p-md space-y-md">
+                    <div class="flex items-center gap-sm border-b border-outline-variant/30 pb-sm">
+                        <div class="w-16 h-16 bg-primary-container border border-tertiary/30 p-1">
+                            <img alt="Logo HIMATEKLI" class="w-full h-full object-contain mix-blend-screen"
+                                src="himtkli.jpg">
+                        </div>
+                        <div>
+                            <h3 class="font-headline-md text-headline-md text-tertiary uppercase">HIMATEKLI</h3>
+                            <p class="font-code-sm text-on-surface-variant text-[10px]">STATUS: AKTIF // DIVISI:
+                                PENGEMBANGAN</p>
+                        </div>
+                    </div>
+                    <div class="grid grid-cols-2 gap-xs">
+                        <div
+                            class="aspect-video border border-outline-variant/30 bg-primary-container overflow-hidden relative group">
+                            <div
+                                class="absolute top-1 left-1 font-code-sm text-[8px] text-tertiary bg-primary-container/80 px-1 z-10">
+                                STILL_03</div>
+                            <img alt="HIMATEKLI Activity 1"
+                                class="w-full h-full object-cover opacity-80 group-hover:opacity-100 transition-opacity cursor-pointer gallery-img"
+                                src="himatekli-kegiatan-1.jpeg">
+                        </div>
+                        <div
+                            class="aspect-video border border-outline-variant/30 bg-primary-container overflow-hidden relative group">
+                            <div
+                                class="absolute top-1 left-1 font-code-sm text-[8px] text-tertiary bg-primary-container/80 px-1 z-10">
+                                STILL_04</div>
+                            <img alt="HIMATEKLI Activity 2"
+                                class="w-full h-full object-cover opacity-80 group-hover:opacity-100 transition-opacity cursor-pointer gallery-img"
+                                src="himatekli-kegiatan-2.jpeg">
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!-- Technical Specifications Table (Bento Style) -->
+        <section class="grid grid-cols-1 lg:grid-cols-12 gap-gutter boot-up">
+            <div
+                class="lg:col-span-4 border border-outline-variant bg-surface-container-lowest p-md flex flex-col justify-between">
+                <div>
+                    <h4 class="font-code-sm text-secondary uppercase mb-xs">PROTOKOL AKTIF</h4>
+                    <p class="font-headline-md text-headline-md uppercase text-on-background">DIAGNOSTIK SISTEM</p>
+                </div>
+                <div class="mt-lg">
+                    <div class="font-code-sm text-on-surface-variant mb-1">OUTPUT_TERMINAL:</div>
+                    <div id="terminal-container"
+                        class="bg-primary-container border border-outline-variant/30 p-2 font-code-sm text-[10px] text-tertiary h-32 overflow-hidden flex flex-col justify-end cursor-text relative">
+                        <div id="terminal-output"
+                            class="flex-grow overflow-y-auto flex flex-col justify-end pb-1 space-y-1">
+                            <p class="">&gt; loading user_profile: ilham_nugroho</p>
+                            <p class="">&gt; origin: Bantul, DIY</p>
+                            <p class="">&gt; current_loc: Pinrang, Sulsel</p>
+                            <p class="">&gt; status: ACTIVE_STUDENT</p>
+                        </div>
+                        <div class="flex items-center">
+                            <span class="mr-1">&gt;</span>
+                            <form id="terminal-form" class="flex-grow m-0 p-0 flex h-full" onsubmit="return false;">
+                                <input type="text" id="terminal-input"
+                                    class="bg-transparent border-none outline-none text-tertiary w-full font-code-sm text-[10px] m-0 p-0 h-full focus:ring-0 focus:outline-none"
+                                    autocomplete="off">
+                            </form>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="lg:col-span-8 border border-outline-variant bg-surface-container-lowest p-md">
+                <div class="flex flex-col h-full">
+                    <div class="flex justify-between items-center mb-sm">
+                        <h4 class="font-code-sm text-secondary uppercase">MAP_COORDINATES</h4><span
+                            class="font-code-sm text-on-surface-variant">LOC: PINRANG</span>
+                    </div>
+                    <div
+                        class="flex-grow min-h-[250px] lg:min-h-0 border border-outline-variant/30 bg-primary-container relative overflow-hidden flex items-center justify-center map-filter">
+                        <iframe title="Peta Lokasi Ilham Nugroho di Pinrang"
+                            src="https://maps.google.com/maps?q=-3.802434,119.6484691&t=&z=18&ie=UTF8&iwloc=&output=embed"
+                            width="100%" height="100%" style="border:0; position: absolute; inset: 0;"
+                            allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+                        <div class="absolute inset-0 opacity-20 bg-circuit-grid pointer-events-none"></div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+    <!-- Footer -->
+    <footer
+        class="relative w-full py-lg px-4 md:px-margin flex flex-col md:flex-row justify-between items-center gap-md bg-surface-container-lowest border-t border-secondary/30 font-code-sm text-code-sm text-center md:text-left">
+        <div class="text-secondary tracking-widest uppercase">©2026 CREATED BY ILHAM NUGROHO</div>
+        <div class="flex gap-md text-on-surface-variant flex-wrap justify-end text-right">
+            <span class="text-[10px]">SYSTEM_STATUS: <span class="animate-pulse text-secondary">ONLINE</span> //
+                SYS_TIME: <span id="sys-time">--:--:--</span></span>
+            <span class="text-[10px]">ENCRYPTION: AES-256</span>
+        </div>
+        <!-- Simple particle effect container (filled via JS) -->
+        <div class="absolute inset-0 pointer-events-none overflow-hidden particle-container"></div>
+    </footer>
+
+
+    <!-- Contact Modal -->
+    <div id="contact-modal"
+        class="fixed inset-0 bg-background/80 backdrop-blur-sm z-[100] hidden items-center justify-center p-md transition-opacity">
+        <div
+            class="bg-surface-container border border-secondary p-lg max-w-md w-full relative chamfered-card shadow-[0_0_30px_rgba(0,238,252,0.2)]">
+            <button id="close-modal"
+                class="absolute top-4 right-4 text-secondary hover:text-white material-symbols-outlined">close</button>
+            <div
+                class="absolute top-2 left-2 font-code-sm text-secondary/70 bg-primary-container/80 px-1 border border-secondary/30 text-[10px]">
+                COMMS_LINK</div>
+
+            <h3 class="font-headline-md text-headline-md text-secondary uppercase mb-4 text-center mt-4">KONEKSI AMAN
+            </h3>
+            <p class="font-code-sm text-on-surface-variant text-center mb-8">Memulai transmisi data ke ILHAM NUGROHO
+                melalui kanal komunikasi terenkripsi.</p>
+
+            <a href="https://wa.me/62895418490194" target="_blank"
+                class="block w-full bg-secondary/10 text-secondary border border-secondary py-3 text-center font-code-sm hover:bg-secondary hover:text-primary-container transition-all neon-border-hover uppercase">
+                INITIATE WHATSAPP LINK
+            </a>
+        </div>
+    </div>
+
+    <!-- Lightbox HUD -->
+    <div id="lightbox" class="fixed inset-0 bg-background/95 z-[200] hidden items-center justify-center p-lg">
+        <button id="close-lightbox"
+            class="absolute top-6 right-6 text-tertiary hover:text-white material-symbols-outlined z-50 text-[32px]">close</button>
+        <div class="relative max-w-5xl w-full h-full max-h-[80vh] flex items-center justify-center group">
+            <!-- HUD Elements -->
+            <div class="hud-corner hud-tl"></div>
+            <div class="hud-corner hud-tr"></div>
+            <div class="hud-corner hud-bl"></div>
+            <div class="hud-corner hud-br"></div>
+
+            <div
+                class="absolute top-4 left-4 font-code-sm text-[10px] text-tertiary animate-pulse z-10 bg-primary-container/50 px-1">
+                REC_MODE: ON</div>
+            <div
+                class="absolute bottom-4 left-4 font-code-sm text-[10px] text-tertiary z-10 bg-primary-container/50 px-1">
+                COORD: 3.7915° S, 119.6385° E</div>
+            <div class="absolute bottom-4 right-4 font-code-sm text-[10px] text-tertiary z-10 bg-primary-container/50 px-1"
+                id="lightbox-time">SYS_TIME: --:--:--</div>
+
+            <img id="lightbox-img" src="" alt="HUD View"
+                class="max-w-full max-h-full object-contain border border-outline-variant/30 p-2 opacity-90 relative z-0">
+        </div>
+    </div>
+
+    <!-- JavaScript Integrations -->
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            // 1. Interactive Terminal
+            const terminalInput = document.getElementById('terminal-input');
+            // Add fade‑in visibility
+            document.querySelectorAll('.animate-fade-in').forEach(el => el.classList.add('visible'));
+            // Generate footer particles
+            const particleContainer = document.createElement('div');
+            particleContainer.className = 'particle-container';
+            particleContainer.style.position = 'absolute';
+            particleContainer.style.inset = '0';
+            particleContainer.style.pointerEvents = 'none';
+            particleContainer.style.overflow = 'hidden';
+            for (let i = 0; i < 30; i++) {
+                const p = document.createElement('div');
+                p.className = 'particle';
+                p.style.top = Math.random() * 100 + 'vh';
+                p.style.left = Math.random() * 100 + 'vw';
+                p.style.animationDelay = Math.random() * 5 + 's';
+                particleContainer.appendChild(p);
+            }
+            document.body.appendChild(particleContainer);
+            // 2. Interactive Terminal
+            // duplicate terminalInput removed
+            const terminalOutput = document.getElementById('terminal-output');
+            const terminalForm = document.getElementById('terminal-form');
+            const terminalContainer = document.getElementById('terminal-container');
+
+            if (terminalContainer) {
+                terminalContainer.addEventListener('click', () => terminalInput.focus());
+            }
+
+            if (terminalForm) {
+                terminalForm.addEventListener('submit', (e) => {
+                    e.preventDefault();
+                    const cmd = terminalInput.value.trim().toLowerCase();
+                    if (!cmd) return;
+
+                    // Echo command
+                    appendTerminal(`> ${cmd}`);
+
+                    // Process command
+                    setTimeout(() => {
+                        if (cmd === 'help') {
+                            appendTerminal('AVAILABLE COMMANDS:');
+                            appendTerminal('- help: list commands');
+                            appendTerminal('- skills: show competencies');
+                            appendTerminal('- contact: show contact info');
+                            appendTerminal('- clear: clear terminal');
+                        } else if (cmd === 'skills') {
+                            appendTerminal('SYS_SKILLS: PLC, Structured Text, IoT, Instalasi Listrik.');
+                        } else if (cmd === 'contact') {
+                            appendTerminal('CONTACT: https://wa.me/62895418490194');
+                        } else if (cmd === 'clear') {
+                            terminalOutput.innerHTML = '';
+                        } else {
+                            appendTerminal(`ERR: Command not found: ${cmd}`);
+                        }
+                    }, 200);
+
+                    terminalInput.value = '';
+                });
+            }
+
+            function appendTerminal(text) {
+                const p = document.createElement('p');
+                p.textContent = text;
+                terminalOutput.appendChild(p);
+                terminalOutput.scrollTop = terminalOutput.scrollHeight;
+            }
+
+            // 2. Skills Progress Bar Animation
+            const skillBars = document.querySelectorAll('.skill-bar');
+            const skillsSection = document.getElementById('skills-section');
+
+            if (skillsSection && skillBars.length > 0) {
+                const observer = new IntersectionObserver((entries) => {
+                    entries.forEach(entry => {
+                        if (entry.isIntersecting) {
+                            setTimeout(() => {
+                                skillBars.forEach(bar => {
+                                    bar.style.width = bar.getAttribute('data-target');
+                                });
+                            }, 300); // slight delay for effect
+                            observer.disconnect();
+                        }
+                    });
+                }, { threshold: 0.2 });
+                observer.observe(skillsSection);
+            }
+
+            // 3. Modals and Buttons
+            const contactModal = document.getElementById('contact-modal');
+            const btnContact = document.getElementById('btn-contact-nav');
+            const btnCloseModal = document.getElementById('close-modal');
+
+            const showModal = () => {
+                contactModal.classList.remove('hidden');
+                contactModal.classList.add('flex');
+            };
+            const hideModal = () => {
+                contactModal.classList.add('hidden');
+                contactModal.classList.remove('flex');
+            };
+
+            if (btnContact) btnContact.addEventListener('click', showModal);
+            if (btnCloseModal) btnCloseModal.addEventListener('click', hideModal);
+            if (contactModal) {
+                contactModal.addEventListener('click', (e) => {
+                    if (e.target === contactModal) hideModal();
+                });
+            }
+
+            const btnInitSys = document.getElementById('btn-init-sys');
+            if (btnInitSys) {
+                btnInitSys.addEventListener('click', () => {
+                    const terminalSection = document.getElementById('terminal-container');
+                    if (terminalSection) {
+                        terminalSection.scrollIntoView({ behavior: 'smooth', block: 'center' });
+                    }
+
+                    // Beri sedikit jeda agar scroll mulai sebelum terminal update
+                    setTimeout(() => {
+                        appendTerminal('> INITIALIZING SYSTEM...');
+                        setTimeout(() => appendTerminal('> DOWNLOADING PROFIL... [||||      ] 40%'), 500);
+                        setTimeout(() => appendTerminal('> DOWNLOADING PROFIL... [||||||||||] 100%'), 1200);
+                        setTimeout(() => appendTerminal('> SYSTEM READY. ALL PROTOCOLS ACTIVE.'), 1800);
+                    }, 300);
+                });
+            }
+
+            // 4. Lightbox HUD
+            const lightbox = document.getElementById('lightbox');
+            const lightboxImg = document.getElementById('lightbox-img');
+            const closeLightbox = document.getElementById('close-lightbox');
+            const galleryImgs = document.querySelectorAll('.gallery-img');
+
+            galleryImgs.forEach(img => {
+                img.addEventListener('click', () => {
+                    lightboxImg.src = img.src;
+                    lightbox.classList.remove('hidden');
+                    lightbox.classList.add('flex');
+                });
+            });
+
+            const hideLightbox = () => {
+                lightbox.classList.add('hidden');
+                lightbox.classList.remove('flex');
+                lightboxImg.src = '';
+            };
+
+            if (closeLightbox) closeLightbox.addEventListener('click', hideLightbox);
+            if (lightbox) {
+                lightbox.addEventListener('click', (e) => {
+                    if (e.target === lightbox) hideLightbox();
+                });
+            }
+
+            // 5. System Time
+            const sysTimeSpan = document.getElementById('sys-time');
+            const lightboxTimeSpan = document.getElementById('lightbox-time');
+
+            const updateTime = () => {
+                const now = new Date();
+                const timeString = now.toLocaleTimeString('en-US', { hour12: false, hour: '2-digit', minute: '2-digit', second: '2-digit' });
+                if (sysTimeSpan) sysTimeSpan.textContent = timeString;
+                if (lightboxTimeSpan) lightboxTimeSpan.textContent = `SYS_TIME: ${timeString}`;
+            };
+
+            updateTime();
+            setInterval(updateTime, 1000);
+
+            // 6. Scroll Reveal Animation (Industrial Boot-up)
+            const bootUpObserver = new IntersectionObserver((entries, observer) => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        // Menambahkan sedikit delay acak untuk efek sistem yang sedang booting
+                        setTimeout(() => {
+                            entry.target.classList.add('active');
+                        }, Math.random() * 200);
+                        observer.unobserve(entry.target);
+                    }
+                });
+            }, { threshold: 0.1 });
+
+            document.querySelectorAll('.boot-up').forEach(el => {
+                bootUpObserver.observe(el);
+            });
+
+            // 7. Smooth Scroll for Navigation Links
+            document.querySelectorAll('nav a[href^="#"]').forEach(anchor => {
+                anchor.addEventListener('click', function (e) {
+                    e.preventDefault();
+                    const targetId = this.getAttribute('href');
+                    const targetElement = document.querySelector(targetId);
+
+                    if (targetElement) {
+                        // Offset untuk fixed navbar (sekitar 80px + margin)
+                        const headerOffset = 90;
+                        const elementPosition = targetElement.getBoundingClientRect().top;
+                        const offsetPosition = elementPosition + window.scrollY - headerOffset;
+
+                        window.scrollTo({
+                            top: offsetPosition,
+                            behavior: 'smooth'
+                        });
+
+                        // Update URL hash tanpa loncat
+                        history.pushState(null, null, targetId);
+                    }
+                });
+            });
+
+            // 8. Mobile Menu Toggle
+            const btnMobileMenu = document.getElementById('btn-mobile-menu');
+            const navMenu = document.getElementById('nav-menu');
+            const navLinks = document.querySelectorAll('.nav-link');
+
+            if (btnMobileMenu && navMenu) {
+                btnMobileMenu.addEventListener('click', () => {
+                    const isHidden = navMenu.classList.contains('hidden');
+                    if (isHidden) {
+                        navMenu.classList.remove('hidden');
+                        navMenu.classList.add('flex');
+                        btnMobileMenu.querySelector('span').textContent = 'close';
+                    } else {
+                        navMenu.classList.add('hidden');
+                        navMenu.classList.remove('flex');
+                        btnMobileMenu.querySelector('span').textContent = 'menu';
+                    }
+                });
+
+                // Tutup menu saat link navigasi diklik (hanya berlaku di mobile)
+                navLinks.forEach(link => {
+                    link.addEventListener('click', () => {
+                        if (window.innerWidth < 768) {
+                            navMenu.classList.add('hidden');
+                            navMenu.classList.remove('flex');
+                            btnMobileMenu.querySelector('span').textContent = 'menu';
+                        }
+                    });
+                });
+            }
+        });
+    </script>
+</body>
+
+</html>
